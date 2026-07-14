@@ -1,4 +1,7 @@
 import { Product, Feature, Stat, Testimonial } from '../types';
+import iphoneImg from '../assets/images/iphone_14_pro_max_permanent_1784066996578.jpg';
+import appleWatchImg from '../assets/images/apple_watch_series_8_permanent_1784067197291.jpg';
+import ipadProImg from '../assets/images/ipad_pro_permanent_1784067298244.jpg';
 
 export const NAV_LINKS = [
   { label: 'Store', href: '#products' },
@@ -11,7 +14,7 @@ export const PRODUCTS: Product[] = [
     name: 'iPhone 14 Pro Max',
     tagline: 'Pro. Beyond.',
     description: 'Crafted with aerospace-grade titanium and an advanced Super Retina XDR display. Re-engineered to feature a highly-coveted space gray chassis, triple-lens pro camera system, and the ground-breaking Dynamic Island.',
-    image: '/src/assets/images/iphone_14_pro_max_permanent_1784066996578.jpg',
+    image: iphoneImg,
     category: 'Mobile Devices',
     price: '$1,099',
     colorway: 'Space Gray Titanium',
@@ -28,7 +31,7 @@ export const PRODUCTS: Product[] = [
     name: 'Apple Watch Series 8',
     tagline: 'A healthy leap ahead.',
     description: 'A physical testament to modern health tracking and craftsmanship. Featuring an always-on display, crash detection, temperature sensing, and advanced workout insights.',
-    image: '/src/assets/images/apple_watch_series_8_permanent_1784067197291.jpg',
+    image: appleWatchImg,
     category: 'Wearables',
     price: '$549',
     colorway: 'Starlight Cream & Silver',
@@ -45,7 +48,7 @@ export const PRODUCTS: Product[] = [
     name: 'iPad Pro',
     tagline: 'Supercharged by M2.',
     description: 'With astonishing performance, superfast wireless connectivity, and next-generation Apple Pencil experience. iPad Pro is the ultimate expression of computing.',
-    image: '/src/assets/images/ipad_pro_permanent_1784067298244.jpg',
+    image: ipadProImg,
     category: 'Computing & Art',
     price: '$899',
     colorway: 'Space Gray with Apple Pencil',
