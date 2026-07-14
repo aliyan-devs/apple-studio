@@ -1,6 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'motion/react';
 import { ArrowUpRight, Play, ChevronDown } from 'lucide-react';
+import appleWatchImg from '../assets/images/apple_watch_series_8_permanent_1784067197291.jpg';
+import ipadProImg from '../assets/images/ipad_pro_permanent_1784067298244.jpg';
+import iphoneImg from '../assets/images/iphone_14_pro_max_permanent_1784066996578.jpg';
 
 interface HeroProps {
   onExploreClick: () => void;
@@ -108,7 +111,7 @@ export default function Hero({ onExploreClick }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-row items-center justify-center gap-3.5 mt-7"
+          className="flex flex-row flex-wrap items-center justify-center gap-3.5 mt-7"
         >
           <motion.a
             href="#products"
@@ -154,7 +157,7 @@ export default function Hero({ onExploreClick }: HeroProps) {
               transition={{ duration: 3.5, repeat: Infinity, repeatDelay: 2.5, ease: 'easeInOut', delay: 1.5 }}
             />
             <img
-              src="/src/assets/images/apple_watch_series_8_permanent_1784067197291.jpg"
+              src={appleWatchImg}
               alt="Apple Watch Series 8"
               className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               referrerPolicy="no-referrer"
@@ -181,7 +184,7 @@ export default function Hero({ onExploreClick }: HeroProps) {
               transition={{ duration: 3.5, repeat: Infinity, repeatDelay: 2.5, ease: 'easeInOut', delay: 2 }}
             />
             <img
-              src="/src/assets/images/ipad_pro_permanent_1784067298244.jpg"
+              src={ipadProImg}
               alt="iPad Pro"
               className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               referrerPolicy="no-referrer"
@@ -202,8 +205,15 @@ export default function Hero({ onExploreClick }: HeroProps) {
             {/* Dynamic Island Screen Cutout for realistic smartphone style */}
             <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-14 h-3.5 bg-black rounded-full z-30 pointer-events-none shadow-[inset_0_1px_1px_rgba(255,255,255,0.15)]" />
             <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-white/20 pointer-events-none z-20" />
+            <motion.div
+              className="absolute inset-0 z-20 pointer-events-none"
+              style={{ background: 'linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.3) 45%, transparent 60%)' }}
+              initial={{ x: '-120%' }}
+              animate={{ x: '120%' }}
+              transition={{ duration: 3.5, repeat: Infinity, repeatDelay: 2.5, ease: 'easeInOut', delay: 1 }}
+            />
             <img
-              src="/src/assets/images/iphone_14_pro_max_permanent_1784066996578.jpg"
+              src={iphoneImg}
               alt="iPhone 14 Pro Max"
               className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               referrerPolicy="no-referrer"
