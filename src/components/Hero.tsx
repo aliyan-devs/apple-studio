@@ -4,7 +4,6 @@ import { ArrowUpRight, Play, ChevronDown } from 'lucide-react';
 import appleWatchImg from '../assets/images/apple_watch_series_8_permanent_1784067197291.jpg';
 import ipadProImg from '../assets/images/ipad_pro_permanent_1784067298244.jpg';
 import iphoneImg from '../assets/images/iphone_14_pro_max_permanent_1784066996578.jpg';
-
 interface HeroProps {
   onExploreClick: () => void;
 }
